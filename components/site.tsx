@@ -232,12 +232,7 @@ export function Footer() {
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-2.5">
             <Logo />
-
-            <span className="relative top-[-1.5px] text-sm tracking-[-0.02em] text-white/70 logofont">
-              Hashed Solutions
-            </span>
           </div>
-
           <p>
             <span className="text-xs text-white/30">
               © 2026 Hashed Solutions
