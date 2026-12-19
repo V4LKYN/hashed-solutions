@@ -90,7 +90,7 @@ export function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-25 border-b border-white/[0.08] bg-[#0b0d0c]/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-4 lg:px-5">
+      <div className="flex h-[76px] w-full items-center justify-between px-6 lg:px-10">
         <Link
           href="/"
           aria-label="Hashed Solutions home"
