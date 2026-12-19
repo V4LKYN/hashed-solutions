@@ -53,7 +53,7 @@ export default function Page() {
               href="#services"
               className="group flex w-fit shrink-0 items-center gap-4 text-sm font-medium text-white transition-colors hover:text-[#58e791] sm:ml-auto"
             >
-              Explore our services
+              Explore our products
 
               <span className="flex size-11 items-center justify-center rounded-full border border-white/20 transition-all duration-300 group-hover:border-[#58e791] group-hover:bg-[#58e791] group-hover:text-[#0b0d0c]">
                 <ArrowUpRight className="size-4" />
