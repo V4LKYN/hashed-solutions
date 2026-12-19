@@ -11,12 +11,58 @@ const tools = [
 export default function Page() {
   return <main className="min-h-screen overflow-hidden bg-[#0b0d0c] text-white">
     <Header />
-    <section className="relative mx-auto flex min-h-[560px] max-w-[1240px] items-end overflow-hidden px-6 pb-20 pt-[92px] lg:min-h-[640px] lg:px-8 lg:pb-24 lg:pt-[108px]">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_28%,rgba(88,231,145,0.12),transparent_24%),linear-gradient(135deg,rgba(255,255,255,0.025),transparent_38%)]" />
-      <div className="pointer-events-none absolute inset-0 opacity-50 [background-image:linear-gradient(rgba(255,255,255,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.045)_1px,transparent_1px)] [background-size:72px_72px] [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_68%,transparent)]" />
-      <div className="pointer-events-none absolute -right-48 top-20 size-[580px] rounded-full bg-[#58e791]/[0.1] blur-[150px]" />
-      <div className="pointer-events-none absolute bottom-[-26%] left-[35%] size-[420px] rounded-full bg-[#58e791]/[0.06] blur-[120px]" />
-      <div className="relative max-w-4xl"><h1 className="max-w-4xl text-[clamp(3.5rem,9vw,8.5rem)] font-medium leading-[0.91] tracking-[-0.07em] text-white">Blockchain integration<br /><span className="relative top-1 text-[#58e791] sm:top-0">made easy.</span></h1><div className="mt-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between"><p className="max-w-md text-base leading-7 text-white/50">Hashed Solutions designs the rails, interfaces, and developer tools that make blockchain easier to integrate, easier to operate, and easier for people to use.</p><a href="#services" className="group flex w-fit items-center gap-3 text-sm text-white">Read the docs <span className="flex size-9 items-center justify-center rounded-full border border-white/20 transition-all group-hover:border-[#58e791] group-hover:bg-[#58e791] group-hover:text-[#0b0d0c]"><ArrowUpRight className="size-4" /></span></a></div></div>
+    <section className="relative isolate overflow-hidden border-b border-white/[0.07] bg-[#0b0d0c]">
+
+      {/* Subtle background lighting */}
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute right-[-10%] top-[-30%] h-[600px] w-[600px] rounded-full bg-[#58e791]/[0.045] blur-[160px]" />
+        <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-[#58e791]/20 to-transparent" />
+      </div>
+
+      <div className="relative mx-auto flex min-h-[620px] max-w-[1240px] items-center px-6 py-28 lg:min-h-[700px] lg:px-8 lg:py-32">
+
+        <div className="w-full max-w-4xl">
+
+          {/* Eyebrow */}
+          <div className="mb-10 flex items-center gap-3">
+            <span className="h-px w-8 bg-[#58e791]" />
+            <span className="text-xs font-medium uppercase tracking-[0.22em] text-[#58e791]">
+              Hashed Solutions
+            </span>
+          </div>
+
+          {/* Main heading */}
+          <h1 className="max-w-4xl text-[clamp(3rem,7vw,6.5rem)] font-medium leading-[1.04] tracking-[-0.055em] text-white">
+            Blockchain integration.{" "}
+            <span className="text-[#58e791]">
+              Simplified.
+            </span>
+          </h1>
+
+          {/* Description and CTA */}
+          <div className="mt-12 flex flex-col gap-10 border-t border-white/10 pt-8 sm:flex-row sm:items-end">
+
+            <p className="max-w-xl text-base leading-8 text-white/50 sm:text-lg">
+              Hashed Solutions develops blockchain infrastructure,
+              integration systems, and developer tools that connect
+              decentralized technology with real-world applications.
+            </p>
+
+            <a
+              href="#services"
+              className="group flex w-fit shrink-0 items-center gap-4 text-sm font-medium text-white transition-colors hover:text-[#58e791] sm:ml-auto"
+            >
+              Explore our services
+
+              <span className="flex size-11 items-center justify-center rounded-full border border-white/20 transition-all duration-300 group-hover:border-[#58e791] group-hover:bg-[#58e791] group-hover:text-[#0b0d0c]">
+                <ArrowUpRight className="size-4" />
+              </span>
+            </a>
+
+          </div>
+
+        </div>
+      </div>
     </section>
     <section id="about" className="mx-auto grid max-w-[1240px] gap-16 px-6 py-24 lg:grid-cols-[1fr_1.4fr] lg:px-8 lg:py-32"><div><SectionLabel>Our Goal</SectionLabel><h2 className="max-w-md text-4xl font-medium leading-tight tracking-[-0.04em] text-white sm:text-5xl">Solutions Beyond Limitations</h2></div><div className="max-w-2xl space-y-7 text-lg leading-8 text-white/50"><p>We are focused on building connective layers between blockchain primitives and the products people actually want to use.</p><p>Our network handles the hard edges: settlement, state, data, developer/user experience; we turn protocol complexity into dependable systems that teams can build on with confidence.</p><p>The result is technology that respects the underlying networks—and makes them feel simple.</p></div></section>
     <section id="services" className="border-y border-white/10 bg-[#101311]"><div className="mx-auto max-w-[1240px] px-6 py-28 lg:px-8 lg:py-36"><div className="mb-20 flex flex-col justify-between gap-8 sm:flex-row sm:items-end"><div><SectionLabel>Our services</SectionLabel><h2 className="text-4xl font-medium tracking-[-0.04em] sm:text-6xl">Systems with purpose.</h2></div><p className="max-w-xs text-sm leading-6 text-white/40">Focused infrastructure for teams moving value, state, and information through decentralized networks.</p></div><div className="grid gap-12 md:grid-cols-3 md:gap-8">{productCatalog.map((product) => <ProductCard key={product.slug} product={product} />)}</div></div></section>
