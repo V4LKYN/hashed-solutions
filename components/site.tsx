@@ -90,7 +90,7 @@ export function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/[0.08] bg-[#0b0d0c]/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-6 lg:px-8">
+      <div className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-4 lg:px-5">
         <Link
           href="/"
           aria-label="Hashed Solutions home"
@@ -98,7 +98,7 @@ export function Header() {
         >
           <Logo />
 
-          <span className="whitespace-nowrap text-[15px] tracking-[-0.02em] text-white logofont">
+          <span className="relative top-[2px] whitespace-nowrap text-[15px] tracking-[-0.02em] text-white logofont">
             Hashed Solutions
           </span>
         </Link>
