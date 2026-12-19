@@ -98,7 +98,7 @@ export function Header() {
         >
           <Logo />
 
-          <span className="relative top-[1px] whitespace-nowrap text-[15px] tracking-[-0.02em] text-white logofont">
+          <span className="relative top-[1.5px] whitespace-nowrap text-[15px] tracking-[-0.02em] text-white logofont">
             Hashed Solutions
           </span>
         </Link>
