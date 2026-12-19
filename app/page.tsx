@@ -35,8 +35,8 @@ export default function Page() {
           <h1 className="max-w-4xl text-[clamp(2.8rem,5.8vw,5.5rem)] font-medium leading-[1.08] tracking-[-0.055em] text-white">
             Blockchain infrastructure
             <br />
-            <span className="text-[#58e791]">
-              for real-world integration.
+            <span className="max-w-4xl text-[clamp(2.8rem,5.8vw,5.5rem)] font-medium leading-[1.08] tracking-[-0.055em] text-white">
+              for <span className-"text-[#58e791]">real-world</span> integration.
             </span>
           </h1>
 
