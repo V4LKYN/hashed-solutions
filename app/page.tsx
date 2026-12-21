@@ -33,7 +33,7 @@ export default function Page() {
 
           {/* Main heading */}
           <h1 className="max-w-4xl text-[clamp(2.8rem,5.8vw,5.5rem)] font-medium leading-[1.08] tracking-[-0.055em] text-white">
-            Blockchain infrastructure
+            Providing solutions
             <br />
             <span className="text-[#58e791]">for real-world integration </span>
           </h1>
